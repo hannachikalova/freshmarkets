@@ -1,0 +1,15 @@
+{
+  "Farmers market veggie frittata": {
+    "time": "35 min",
+    "ingredients": ["eggs", "potatoes", "spinach", "bell peppers", "onion", "cheese", "herbs", "olive oil"],
+    "steps": [
+      "Heat the oven to 375°F.",
+      "Cut 2 small potatoes into thin slices and cook them in an oven-safe pan with 1 tbsp olive oil for 8 minutes, until soft.",
+      "Add 1 chopped onion and 1 chopped bell pepper and cook 5 more minutes.",
+      "Stir in 2 handfuls of spinach until it wilts.",
+      "Beat 6 eggs with a pinch of salt and some chopped herbs, pour them over the vegetables and sprinkle with cheese.",
+      "Cook 2 minutes on the stove until the edges set, then bake 12–15 minutes until the middle is firm.",
+      "Let it cool 5 minutes, then cut into slices. Leftovers keep 3 days in the fridge."
+    ]
+  }
+}
