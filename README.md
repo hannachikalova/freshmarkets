@@ -56,7 +56,7 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 | `data/meals.csv` | The meals, made by `build_products.py` |
 | `supabase_setup.sql` | Makes the recipes table in Supabase |
 | `data/my_recipes.json` | My recipes (the user's own; starts with our example, a farmers market veggie frittata) |
-| `data/markets_2026_raw.csv` | Kamali's 2026 market list |
+| `data/markets_2026_raw.csv` | The market list (Kamali's 2026 list, checked and updated Nov 30) |
 | `geocode.py` | Adds map coordinates and makes `data/markets.csv` |
 | `data/markets.csv` | The markets the website reads |
 | `data/products.csv` | Seasonal products: nutrition, vitamins, meal ideas |
@@ -66,13 +66,13 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 
 ## 3. The market data (important)
 
-- **`data/markets_2026_raw.csv`** is Kamali's 2026 market list from the City of Chicago farmers market schedule.
-- The last three rows are **indoor winter markets** we added: Green City Market at Avondale (Saturdays, Dec 5 – Mar 20), the Winter Indoor Market at Water Tower Place (Sundays, Jan 3 – Mar 21, 2027) and the 61st Street indoor market at Experimental Station (selected Saturdays, Nov – Apr).
+- **`data/markets_2026_raw.csv`** started as Kamali's 2026 market list from the City of Chicago farmers market schedule. This is the **updated version** (52 rows): fixed, with websites, products and LINK added.
+- We added **5 indoor winter markets**: Green City Market at Avondale (Saturdays, Dec 5 – Mar 20), Logan Square Indoor (Saturdays, Nov 28 – Mar 27), Wicker Park Indoor (select Sundays, Dec 6 – Mar 14), the Winter Indoor Market at Water Tower Place (Sundays, Jan 3 – Mar 21, 2027) and the 61st Street indoor market at Experimental Station (selected Saturdays, Nov – Apr).
 - **Farm stores (`type` = store):** Farm on Ogden (Tue–Sat, year-round; produce grown by Chicago Botanic Garden's Windy City Harvest farmers). A store has one row per day it's open, so the same "open on this day" code works for it. Also added the Logan Square (Saturdays) and Wicker Park (Sundays) indoor winter markets.
 - **We checked every market (Nov 30, 2026)** against market websites, the Sun-Times 2026 guide and CBS Chicago's copy of the city list. We added a `website` column, filled `product_categories` where a source says what vendors sell, fixed LINK where it was confirmed, and corrected wrong dates and addresses (Ravenswood, Mercado de Colores, Northcenter, Plant Chicago, Printers Row, Farm on Ogden, Uptown, Andersonville, 61st Street). Empty cells mean we couldn't confirm it. Full notes: `Chicago farmers markets data check.md`.
 - **Run `python3 geocode.py` once** (with internet). It adds latitude/longitude for every address using the free US Census Geocoder and saves **`data/markets.csv`**, which the website reads. Until you run it, the website shows 0 markets.
-- At the end it lists any market it couldn't find (for example "Farm on Ogden's Summer Market" has no address). Look those up in Google Maps (right-click the spot to copy the coordinates) and type them into `data/markets_2026_raw.csv`, then run `geocode.py` again.
-- **Products:** fill the `product_categories` column in `data/markets_2026_raw.csv` for each market (from the USDA Local Food Portal or the market's website), like `vegetables;eggs;honey`, then run `geocode.py` again. Allowed words: vegetables, fruit, eggs, meat, dairy, honey, bread. Markets without products still show, marked "Products not listed yet".
+- At the end it lists any market it couldn't find. Look those up in Google Maps (right-click the spot to copy the coordinates) and type them into `data/markets_2026_raw.csv`, then run `geocode.py` again.
+- **Products:** the `product_categories` column lists confirmed product types, like `vegetables;eggs;honey` (allowed words: vegetables, fruit, eggs, meat, dairy, honey, bread). To add more, edit the file and run `geocode.py` again. Markets without confirmed products still show, with the usual products marked "likely, not confirmed".
 - **`data/products.csv`** has 40 foods: every fruit and vegetable on the Illinois Extension "What's in Season" chart (Apr–Nov), plus eggs. Storage crops tagged "Winter" on the Illinois Grown pages (potatoes, onions, garlic, greens, sweet potatoes, winter squash) also show Dec–Feb. Nutrition is per 100 g, raw, from USDA FoodData Central (SR Legacy); % daily value uses FDA daily values. To change foods, edit `build_products.py` and run `python3 build_products.py`. Spot-check a few numbers on fdc.nal.usda.gov before the presentation.
 - **Pictures:** every food has a drawn cartoon from `art.py` (the `pic` column). Markets show the pictures for the product types they sell; if a market's products aren't confirmed, the app shows the usual farmers-market products faded as "likely, not confirmed".
 - **Market products:** `product_categories` = confirmed product types; `also_sells` = other things sources mention (flowers, juice, ...).
