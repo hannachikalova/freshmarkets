@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>FreshMarkets: Chicago farmers markets this weekend</title>
+  <link>https://freshmarkets.streamlit.app</link>
+  <description>Farmers markets open in Chicago this Friday to Sunday. Updated every Friday.</description>
+  <lastBuildDate>Tue, 01 Dec 2026 04:08:26 +0000</lastBuildDate>
+  <item>
+    <title>Friday, Dec 4: 1 farmers market(s) open</title>
+    <link>https://freshmarkets.streamlit.app</link>
+    <guid isPermaLink="false">freshmarkets-2026-12-04</guid>
+    <pubDate>Tue, 01 Dec 2026 04:08:26 +0000</pubDate>
+    <description>Farm on Ogden (farm store) (11 AM–6 PM, 3555 W. Ogden Ave.)</description>
+  </item>
+  <item>
+    <title>Saturday, Dec 5: 5 farmers market(s) open</title>
+    <link>https://freshmarkets.streamlit.app</link>
+    <guid isPermaLink="false">freshmarkets-2026-12-05</guid>
+    <pubDate>Tue, 01 Dec 2026 04:08:26 +0000</pubDate>
+    <description>Farm on Ogden (farm store) (9 AM–3 PM, 3555 W. Ogden Ave.); Mercado de Colores (10 AM–2 PM, 2759 S. Harding Ave.); Green City Market at Avondale (indoor winter) (8 AM–1 PM, 3031 N. Rockwell St.); Logan Square Indoor Farmers Market (winter) (10 AM–2 PM, 2800 N. Milwaukee Ave.); 61st Street Indoor Market (winter) (9 AM–2 PM, 6100 S. Blackstone Ave.)</description>
+  </item>
+  <item>
+    <title>Sunday, Dec 6: 1 farmers market(s) open</title>
+    <link>https://freshmarkets.streamlit.app</link>
+    <guid isPermaLink="false">freshmarkets-2026-12-06</guid>
+    <pubDate>Tue, 01 Dec 2026 04:08:26 +0000</pubDate>
+    <description>Wicker Park Indoor Farmers Market (winter) (10 AM–2 PM, 1750 N. Milwaukee Ave.)</description>
+  </item>
+</channel>
+</rss>

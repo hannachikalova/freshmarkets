@@ -15,6 +15,19 @@ accept LINK. It's a student project for COMP 150 at Loyola University Chicago
 (Hanna Chikalova and Kamali Cooper).
 """)
 
+st.markdown("#### Get weekly updates")
+rss = "https://raw.githubusercontent.com/hannachikalova/freshmarkets/main/feed.xml"
+try:
+    channel = st.secrets["TELEGRAM_CHANNEL"].lstrip("@")
+except Exception:
+    channel = None
+lines = []
+if channel:
+    lines.append(f"- **Telegram:** join [t.me/{channel}](https://t.me/{channel}). Every Friday we post "
+                 "the farmers markets open that weekend.")
+lines.append(f"- **RSS feed:** follow [{rss}]({rss}) in any RSS reader (like Feedly). It updates every Friday.")
+st.markdown("\n".join(lines))
+
 st.markdown("#### Leave feedback")
 with st.form("feedback", clear_on_submit=True):
     name = st.text_input("First name (optional)")

@@ -63,6 +63,9 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 | `analysis.py` | Makes the 6 Analysis charts in `charts/` (run `python3 analysis.py`) |
 | `views/analysis.py` | Analysis page: the charts with a takeaway each |
 | `views/about.py` | About, feedback form and privacy policy |
+| `weekly.py` | Every Friday: posts this weekend's markets to Telegram and writes `feed.xml` (RSS) |
+| `.github/workflows/weekly.yml` | Runs `weekly.py` every Friday on GitHub Actions |
+| `feed.xml` | The RSS feed |
 | `build_products.py` | Makes `data/products.csv` (season months, nutrition, meals) |
 | `data/neighborhoods.csv` | Neighborhood → coordinates, for distance |
 | `.streamlit/config.toml` | Colors (beige + brown) |
@@ -98,6 +101,12 @@ The code is in `logic.py` (`load_recipes`, `save_recipes`, using Supabase's REST
 3. Go to https://share.streamlit.io, sign in with GitHub, click **Create app**, pick the repo, branch `main` and `app.py`, and click **Deploy**.
 4. If you use Supabase, paste the secrets under the app's **Settings → Secrets**.
 5. You get a public link that works on phones.
+
+## 6. Weekly Telegram post and RSS feed (extra credit)
+
+- **Telegram:** a bot posts the markets open this Friday–Sunday to our channel every Friday.
+- **RSS:** `feed.xml`, link: https://raw.githubusercontent.com/hannachikalova/freshmarkets/main/feed.xml
+- Both are made by `weekly.py`, run by GitHub Actions (`.github/workflows/weekly.yml`). The bot token is a GitHub secret (`TELEGRAM_TOKEN`, `TELEGRAM_CHAT`), never in the code.
 
 ## Data sources
 
