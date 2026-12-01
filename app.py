@@ -16,5 +16,6 @@ pages = st.navigation([
     st.Page("views/map.py", title="Map", icon=":material/location_on:"),
     st.Page("views/season.py", title="Season", icon=":material/eco:"),
     st.Page("views/recipes.py", title="Recipes", icon=":material/menu_book:"),
+    st.Page("views/about.py", title="About & feedback", icon=":material/chat:"),
 ])
 pages.run()

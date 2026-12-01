@@ -4,7 +4,7 @@ Find where to buy food directly from farmers in Chicago: which farmers markets a
 
 COMP 150-003 Final Project · Hanna Chikalova, Kamali Cooper
 
-**Live site:** _add the Streamlit Cloud link here_
+**Live site:** https://freshmarkets.streamlit.app
 
 **Who it's for:** Chicago residents who want fresh, farm-grown food but don't know where or when farmers markets are open, especially people without a car.
 

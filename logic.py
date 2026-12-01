@@ -308,3 +308,17 @@ def save_recipes(recipes, db=None):
             requests.post(f"{db['url']}/rest/v1/recipes", headers=h, json=rows, timeout=15).raise_for_status()
         return
     RECIPES_FILE.write_text(json.dumps(recipes, indent=2, ensure_ascii=False))
+
+
+# ---------- Feedback from real users ----------
+FEEDBACK_FILE = DATA / "feedback.csv"
+
+
+def save_feedback(row, db=None):
+    """row = {"name":..., "rating": 1-5, "used_for":..., "liked":..., "improve":...}"""
+    if db:
+        requests.post(f"{db['url']}/rest/v1/feedback", headers=_db_headers(db),
+                      json=row, timeout=15).raise_for_status()
+        return
+    df = pd.DataFrame([row])
+    df.to_csv(FEEDBACK_FILE, mode="a", header=not FEEDBACK_FILE.exists(), index=False)
