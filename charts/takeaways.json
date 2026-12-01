@@ -1,0 +1,38 @@
+[
+  {
+    "file": "1_days.png",
+    "title": "Farmers markets by day of the week",
+    "question": "On which day can I shop?",
+    "takeaway": "Saturday is the biggest market day (15 outdoor markets); Monday has the fewest (2), so weekend shoppers have the most choice."
+  },
+  {
+    "file": "2_months.png",
+    "title": "How many markets are open each month",
+    "question": "In which season can I shop?",
+    "takeaway": "Markets peak in Jul (40 open) and drop to 6 in December\u2013March, when only indoor markets and the Farm on Ogden store stay open."
+  },
+  {
+    "file": "3_distance.png",
+    "title": "How far is the nearest open market?",
+    "question": "How far do I have to go?",
+    "takeaway": "On a summer Saturday the nearest market is 1.4 miles away on average; in winter it is 3.1 miles, so in winter you usually need transit."
+  },
+  {
+    "file": "4_link.png",
+    "title": "Do markets accept LINK (SNAP)?",
+    "question": "Can people using SNAP shop there?",
+    "takeaway": "67% of markets (31 of 46) accept LINK, and many double it with Link Up Illinois, so farmers markets are an option for SNAP shoppers too."
+  },
+  {
+    "file": "5_products.png",
+    "title": "What do markets sell?",
+    "question": "What can I buy there?",
+    "takeaway": "Vegetables are the most common (22 of 27 markets), followed by meat (16) and dairy (14). 19 markets don't publish what they sell, which is a limit of our data."
+  },
+  {
+    "file": "6_seasonal.png",
+    "title": "Illinois fruits and vegetables in season by month",
+    "question": "What is in season when?",
+    "takeaway": "August has the most local produce in season (32 of 39 foods); in January only 6 stored crops (like potatoes, onions and squash) are available, and March has 0, the hardest month to eat local."
+  }
+]

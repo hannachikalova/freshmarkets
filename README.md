@@ -60,6 +60,9 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 | `geocode.py` | Adds map coordinates and makes `data/markets.csv` |
 | `data/markets.csv` | The markets the website reads |
 | `data/products.csv` | Seasonal products: nutrition, vitamins, meal ideas |
+| `analysis.py` | Makes the 6 Analysis charts in `charts/` (run `python3 analysis.py`) |
+| `views/analysis.py` | Analysis page: the charts with a takeaway each |
+| `views/about.py` | About, feedback form and privacy policy |
 | `build_products.py` | Makes `data/products.csv` (season months, nutrition, meals) |
 | `data/neighborhoods.csv` | Neighborhood → coordinates, for distance |
 | `.streamlit/config.toml` | Colors (beige + brown) |
