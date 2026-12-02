@@ -36,7 +36,7 @@ def to_list(text):
 
 
 def load_markets(path=DATA / "markets.csv"):
-    """Read the market list (made by geocode.py from Kamali's data).
+    """Read the market list (made by geocode.py from data/markets_2026_raw.csv).
 
     Markets without coordinates can't go on the map or get a distance,
     so they are left out until geocode.py (or a person) fills them in.
