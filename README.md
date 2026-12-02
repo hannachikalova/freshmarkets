@@ -56,7 +56,7 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 | `data/meals.csv` | The meals, made by `build_products.py` |
 | `supabase_setup.sql` | Makes the recipes table in Supabase |
 | `data/my_recipes.json` | My recipes (the user's own; starts with our example, a farmers market veggie frittata) |
-| `data/markets_2026_raw.csv` | The market list (Kamali's 2026 list, checked and updated Nov 30) |
+| `data/markets_2026_raw.csv` | The market list (The City of Chicago 2026 schedule, checked and corrected by hand for every market Nov 30) |
 | `geocode.py` | Adds map coordinates and makes `data/markets.csv` |
 | `data/markets.csv` | The markets the website reads |
 | `data/products.csv` | Seasonal products: nutrition, vitamins, meal ideas |
@@ -72,7 +72,7 @@ Tip: in winter most outdoor markets are closed. Use **"Or pick another date"** a
 
 ## 3. The market data (important)
 
-- **`data/markets_2026_raw.csv`** started as Kamali's 2026 market list from the City of Chicago farmers market schedule. This is the **updated version** (52 rows): fixed, with websites, products and LINK added.
+- **`data/markets_2026_raw.csv`** is our 2026 market list from the City of Chicago farmers market schedule. This is the **updated version** (52 rows): fixed, with websites, products and LINK added.
 - We added **5 indoor winter markets**: Green City Market at Avondale (Saturdays, Dec 5 – Mar 20), Logan Square Indoor (Saturdays, Nov 28 – Mar 27), Wicker Park Indoor (select Sundays, Dec 6 – Mar 14), the Winter Indoor Market at Water Tower Place (Sundays, Jan 3 – Mar 21, 2027) and the 61st Street indoor market at Experimental Station (selected Saturdays, Nov – Apr).
 - **Farm stores (`type` = store):** Farm on Ogden (Tue–Sat, year-round; produce grown by Chicago Botanic Garden's Windy City Harvest farmers). A store has one row per day it's open, so the same "open on this day" code works for it. Also added the Logan Square (Saturdays) and Wicker Park (Sundays) indoor winter markets.
 - **We checked every market (Nov 30, 2026)** against market websites, the Sun-Times 2026 guide and CBS Chicago's copy of the city list. We added a `website` column, filled `product_categories` where a source says what vendors sell, fixed LINK where it was confirmed, and corrected wrong dates and addresses (Ravenswood, Mercado de Colores, Northcenter, Plant Chicago, Printers Row, Farm on Ogden, Uptown, Andersonville, 61st Street). Empty cells mean we couldn't confirm it. Full notes: `Chicago farmers markets data check.md`.
