@@ -1,7 +1,7 @@
-"""Turn Kamali's market list into data/markets.csv for the website.
+"""Turn our market list into data/markets.csv for the website.
 
 What it does:
-  1. Reads data/markets_2026_raw.csv (Kamali's file).
+  1. Reads data/markets_2026_raw.csv (our checked market list).
   2. For every market without latitude/longitude, asks the free US Census
      Geocoder for the coordinates of its address.
   3. Renames the columns to what the website expects and saves data/markets.csv.
@@ -9,7 +9,7 @@ What it does:
 Run it from the freshmarkets folder (needs internet):
     python3 geocode.py
 
-Run it again any time Kamali updates her file. Markets that still have no
+Run it again any time the market list changes. Markets that still have no
 coordinates are printed at the end so you can fix the address or look the
 coordinates up in Google Maps (right-click the spot) and type them in.
 """
